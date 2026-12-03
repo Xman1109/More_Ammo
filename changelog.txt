@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.5.23
+Date: 2026-12-03
+  Changes:
+    - Updated to Factorio 2.1 (thanks Capta1n-n9m0)
+    - Merged PR: Add option to keep vanilla ammo recipes ... (thanks ydepledt)
+---------------------------------------------------------------------------------------------------
 Version: 1.5.22
 Date: 2026-02-17
   Changes:
